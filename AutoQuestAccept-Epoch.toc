@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: AutoQuestAccept Epoch
+## Notes: Hold SHIFT to auto-progress quests. Use /aqa to toggle.
+## Author: Cursor Assistant
+## Version: 1.0.0
+## SavedVariables: AutoQuestAcceptEpochDB
+
+AutoQuestAcceptEpoch.lua
